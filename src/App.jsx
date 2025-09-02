@@ -1,10 +1,10 @@
 import React from "react";
-import AutoCounter from "./components/AutoCounter.jsx";
+import SearchUserList from "./components/SearchUserList.jsx";
 
 function App() {
   return (
     <div>
-      <AutoCounter />
+      <SearchUserList />
     </div>
   );
 }
